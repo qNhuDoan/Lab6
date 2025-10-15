@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173559749747",
+    "project_id": "createmessage2025-c3b36",
+    "storage_bucket": "createmessage2025-c3b36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173559749747:android:ccb7e2b0917e39aba3de06",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxw6Kw1PPbUJstYxOzpo7-TA8NnA5x9Ws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
